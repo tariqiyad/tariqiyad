@@ -15,7 +15,7 @@
 
 AI Engineering student at Bahçeşehir University, based in Turkey, graduating in 2027. I like to understand an idea from the intuition first and then build it. Looking for my first internship in AI/ML, and turning my course projects into solid portfolio repos.
 
-🔭 &nbsp;I'm currently working on **an accounting software prototype for companies** and **T App, a Windows tray panel.**  
+
 🌱 &nbsp;I'm currently learning **machine learning fundamentals, optimization, and statistics for engineering.**  
 👯 &nbsp;I'm looking to collaborate on **AI projects and small business software.**  
 🤔 &nbsp;I'm looking for help with **getting my first AI/ML internship.**  
