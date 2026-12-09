@@ -51,8 +51,8 @@ AI Engineering student at Bahçeşehir University, based in Turkey, graduating i
 ## Featured Projects
 
 ### 🖥️ [T App](https://github.com/tariqiyad/T-App)
-A small Windows panel above the taskbar clock with a timer, time tracker, notes, clipboard history, screenshots with an editor, text/QR recognition, file converter, archives and more. Built with Electron.
-`Electron` · `JavaScript` · `Windows`
+A personal assistant for Windows with three parts that share the same data: a full app window, a bar above the taskbar clock, and a notch on the top edge of the screen. To-dos with a calendar and reminders, a time tracker, notes, snippets, clipboard history, screenshots with an editor, text/QR recognition, a file converter and more. Your to-dos, notes and tasks are also on your iPhone and iPad, locked with your password before they sync to your own database. Built with Electron.
+`Electron` · `JavaScript` · `Windows` · `iPhone & iPad`
 
 <!--
 ### 📒 Accounting system
